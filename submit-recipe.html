@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="server/submit.php" method="POST" enctype="multipart/form-data">
+        <input type="text" name="title" placeholder="Recipes name" required>
+        <textarea name="ingredients" id="ingredients" placeholder="ingredients"></textarea>
+        <textarea name="steps" id="steps" placeholder="Cookking steps"></textarea>
+        <select name="category" id="category" required>
+             <option value="">Select Category</option>
+            <option value="Breakfast">Breakfast</option>
+            <option value="Lunch">Lunch</option>
+            <option value="Dinner">Dinner</option>
+            <option value="Snacks">Snacks</option>
+            <option value="Dessert">Dessert</option>
+            <option value="Cocktail">Cocktail</option>
+            <option value="Noodles">Noodles</option>
+            <option value="Coffee">Coffee</option>
+        </select>
+        <input type="file" name="image" accept="image/*" required>
+
+        <button type="submit">Submit recipe</button>
+
+    </form>
+</body>
+</html>
